@@ -1,0 +1,47 @@
+{
+  "channel_name": "GAMOV Shop",
+  "language": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices_rotation": ["en-US-AndrewMultilingualNeural", "en-US-AvaMultilingualNeural", "en-US-BrianMultilingualNeural", "en-US-EmmaMultilingualNeural"],
+  "stores": [
+    {
+      "key": "gamov",
+      "name": "GAMOV",
+      "domain": "https://gamov.shop",
+      "accent": "#F5B700",
+      "weight": 1.0
+    },
+    {
+      "key": "mlh",
+      "name": "Merry Little Home",
+      "domain": "https://merrylittlehome.myshopify.com",
+      "accent": "#3B82F6",
+      "weight": 1.0
+    }
+  ],
+  "exclude_product_types": ["Tactical & Self Defense", "Gift Cards"],
+  "exclude_title_words": ["knife", "baton", "stiletto", "karambit", "tactical sight", "pepper spray", "cross necklace", "rosary", "buddha", "jesus", "bible", "angel wings", "evil eye", "hamsa"],
+  "min_price": 15,
+  "no_repeat_days": 45,
+  "short": {
+    "width": 1080,
+    "height": 1920,
+    "target_seconds": 32,
+    "min_seconds": 20,
+    "max_seconds": 50,
+    "max_images": 5
+  },
+  "long": {
+    "width": 1920,
+    "height": 1080,
+    "products_per_video": 8,
+    "max_images_per_product": 2
+  },
+  "privacy": "public",
+  "category_id": "26",
+  "made_for_kids": false,
+  "utm": "utm_source=youtube&utm_medium=video&utm_campaign=ytbot",
+  "gemini_model": "gemini-2.0-flash",
+  "exploration": 0.3,
+  "disclosure": "This product is sold in our own store. Prices and stock can change; check the link for the current price."
+}
