@@ -36,6 +36,11 @@
       "ts": 1797203597,
       "where": "short",
       "msg": "The credentials do not contain the necessary fields need to refresh the access token. You must specify refresh_token, token_uri, client_id, and client_secret."
+    },
+    {
+      "ts": 1797215744,
+      "where": "long",
+      "msg": "The credentials do not contain the necessary fields need to refresh the access token. You must specify refresh_token, token_uri, client_id, and client_secret."
     }
   ]
 }
