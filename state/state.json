@@ -91,6 +91,11 @@
       "ts": 1797368062,
       "where": "long",
       "msg": "404 Client Error: Not Found for url: https://cdn.shopify.com/s/files/1/1031/3688/7098/files/10-pieces-stainless-steel-ear-wax-removal-tool-set-beauty-personal-care-dailysale-256177.jpg?v=1797132370&width=1400"
+    },
+    {
+      "ts": 1797377094,
+      "where": "short",
+      "msg": "The credentials do not contain the necessary fields need to refresh the access token. You must specify refresh_token, token_uri, client_id, and client_secret."
     }
   ]
 }
