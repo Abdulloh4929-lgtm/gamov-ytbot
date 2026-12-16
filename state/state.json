@@ -101,6 +101,11 @@
       "ts": 1797385712,
       "where": "long",
       "msg": "The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md"
+    },
+    {
+      "ts": 1797390158,
+      "where": "short",
+      "msg": "The credentials do not contain the necessary fields need to refresh the access token. You must specify refresh_token, token_uri, client_id, and client_secret."
     }
   ]
 }
